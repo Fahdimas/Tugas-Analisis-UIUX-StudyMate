@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>StudyMate – Halaman 3: Flashcard</title>
+<link rel="stylesheet" href="shared.css"/>
+<style>
+  .card-stack-wrap { position: relative; height: 220px; margin: 0 14px 13px; }
+  .card-shadow-2 { position: absolute; top: 17px; left: 11px; right: 11px; height: 195px; background: #BFDBFE; border-radius: 18px; }
+  .card-shadow-1 { position: absolute; top: 8px; left: 5px; right: 5px; height: 200px; background: #DBEAFE; border-radius: 18px; }
+  .card-main {
+    position: absolute; top: 0; left: 0; right: 0; height: 205px;
+    background: #fff; border-radius: 18px; border: 1px solid var(--border);
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 20px 18px; text-align: center;
+  }
+  .card-question { font-size: 15px; font-weight: 600; color: var(--text); line-height: 1.5; margin-top: 12px; }
+  .card-hint { font-size: 11px; color: var(--text3); margin-top: 16px; display: flex; align-items: center; gap: 5px; }
+
+  .answer-card {
+    background: #F0FDF4; border: 1px solid #BBF7D0;
+    border-radius: var(--r); padding: 11px 13px; margin: 0 14px 13px;
+  }
+  .answer-label { font-size: 11px; font-weight: 700; color: #166534; margin-bottom: 5px; }
+  .answer-text { font-size: 12px; color: #15803D; line-height: 1.7; }
+
+  .swipe-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; padding: 0 14px; }
+  .swipe-btn {
+    border-radius: var(--r); padding: 12px 8px;
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+    font-size: 13px; font-weight: 700;
+  }
+  .swipe-no { background: var(--red-light); color: #B71C1C; }
+  .swipe-yes { background: var(--green-light); color: #1B5E20; }
+
+  .stats-row { display: flex; justify-content: space-around; padding: 12px 14px 0; }
+  .stats-row .stat { text-align: center; }
+  .stats-row .stat .num { font-size: 17px; font-weight: 700; }
+  .stats-row .stat .lbl { font-size: 10px; color: #6B7280; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  .stats-divider { width: 1px; background: #E5E7EB; }
+</style>
+</head>
+<body>
+
+<div class="page-label"><span>📱 Halaman 3 — Flashcard  ·  Screenshot halaman ini untuk laporan</span></div>
+
+<nav class="page-nav">
+  <a href="1_onboarding.html">1 · Onboarding</a>
+  <a href="2_dashboard.html">2 · Dashboard</a>
+  <a href="3_flashcard.html" class="active">3 · Flashcard</a>
+  <a href="4_studyroom.html">4 · Study Room</a>
+</nav>
+
+<div class="phone">
+  <div class="screen">
+    <div class="dynamic-island"></div>
+    <div class="status-bar" style="color:var(--text); padding-top:18px;">
+      <span>9:41</span>
+      <div class="icons"><div class="battery" style="color:#374151;"><div class="battery-fill"></div></div></div>
+    </div>
+
+    <div class="topbar">
+      <div class="topbar-left">
+        <div class="back-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        </div>
+        <div>
+          <p class="page-title">Flashcard</p>
+          <p class="page-sub">Kalkulus Integral · Matematika</p>
+        </div>
+      </div>
+      <span class="pill pill-blue">12 / 40</span>
+    </div>
+
+    <div style="padding:0 14px 9px;">
+      <div class="progress-track"><div class="progress-fill" style="width:30%;"></div></div>
+    </div>
+
+    <!-- Card stack -->
+    <div class="card-stack-wrap">
+      <div class="card-shadow-2"></div>
+      <div class="card-shadow-1"></div>
+      <div class="card-main">
+        <span class="pill pill-blue">Definisi</span>
+        <p class="card-question">Apa yang dimaksud dengan integral tentu (definite integral)?</p>
+        <div style="width:44px;height:1px;background:#E5E7EB;margin:13px auto;"></div>
+        <p class="card-hint">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Ketuk untuk lihat jawaban
+        </p>
+      </div>
+    </div>
+
+    <!-- Answer -->
+    <div class="answer-card">
+      <p class="answer-label">✓ Jawaban:</p>
+      <p class="answer-text">Integral tentu adalah nilai luas daerah di bawah kurva f(x) dari batas a ke b, dinyatakan sebagai ∫ₐᵇ f(x)dx. Hasilnya adalah sebuah bilangan skalar.</p>
+    </div>
+
+    <!-- Swipe buttons -->
+    <div class="swipe-row">
+      <div class="swipe-btn swipe-no">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        Perlu Diulang
+      </div>
+      <div class="swipe-btn swipe-yes">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        Paham
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-row">
+      <div class="stat"><p class="num" style="color:#1B5E20;">8</p><p class="lbl">Paham</p></div>
+      <div class="stats-divider"></div>
+      <div class="stat"><p class="num" style="color:#B71C1C;">4</p><p class="lbl">Diulang</p></div>
+      <div class="stats-divider"></div>
+      <div class="stat"><p class="num" style="color:#374151;">28</p><p class="lbl">Sisa</p></div>
+    </div>
+
+    <div class="bottom-nav" style="margin-top:auto;">
+      <div class="nav-item">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <span>Beranda</span>
+      </div>
+      <div class="nav-item active">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <div class="nav-dot"></div><span>Belajar</span>
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <span>Kelompok</span>
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <span>Profil</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

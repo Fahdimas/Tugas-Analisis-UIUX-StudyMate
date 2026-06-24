@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>StudyMate – Halaman 4: Study Room</title>
+<link rel="stylesheet" href="shared.css"/>
+<style>
+  .member-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin: 0 14px 13px; }
+  .member-card {
+    background: var(--card); border-radius: var(--r);
+    border: 1px solid var(--border); padding: 11px 13px;
+    display: flex; align-items: center; gap: 9px;
+  }
+  .member-avatar-wrap { position: relative; flex-shrink: 0; }
+  .member-avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 700; color: #fff;
+  }
+  .status-dot { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid #fff; position: absolute; bottom: 0; right: 0; }
+  .member-name { font-size: 12px; font-weight: 600; color: var(--text); }
+  .member-status { font-size: 10px; margin-top: 1px; }
+
+  .timer-card {
+    background: var(--card); border-radius: 18px;
+    border: 1px solid var(--border); padding: 16px;
+    margin: 0 14px 11px; text-align: center;
+  }
+  .timer-label { font-size: 11px; color: var(--text2); margin-bottom: 12px; }
+  .timer-ring-wrap { position: relative; width: 110px; height: 110px; margin: 0 auto 13px; }
+  .timer-time { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 700; color: var(--text); }
+  .timer-controls { display: flex; gap: 9px; }
+  .timer-btn-main {
+    flex: 1; background: var(--red); color: #fff;
+    border-radius: var(--r); padding: 11px;
+    font-size: 13px; font-weight: 700;
+    display: flex; align-items: center; justify-content: center; gap: 7px;
+  }
+  .timer-btn-sec {
+    width: 44px; background: #F3F4F6; border-radius: var(--r);
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border);
+  }
+
+  .status-legend { display: flex; justify-content: center; gap: 18px; padding: 0 14px 5px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--text2); }
+  .legend-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+
+  .chat-hint {
+    margin: 9px 14px 0; background: #fff; border: 1px solid var(--border);
+    border-radius: 11px; padding: 10px 13px;
+    display: flex; align-items: center; gap: 9px;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-label"><span>📱 Halaman 4 — Study Room  ·  Screenshot halaman ini untuk laporan</span></div>
+
+<nav class="page-nav">
+  <a href="1_onboarding.html">1 · Onboarding</a>
+  <a href="2_dashboard.html">2 · Dashboard</a>
+  <a href="3_flashcard.html">3 · Flashcard</a>
+  <a href="4_studyroom.html" class="active">4 · Study Room</a>
+</nav>
+
+<div class="phone">
+  <div class="screen">
+    <div class="dynamic-island"></div>
+    <div class="status-bar" style="color:var(--text); padding-top:18px;">
+      <span>9:41</span>
+      <div class="icons"><div class="battery" style="color:#374151;"><div class="battery-fill"></div></div></div>
+    </div>
+
+    <div class="topbar">
+      <div class="topbar-left">
+        <div class="back-btn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        </div>
+        <div>
+          <p class="page-title">Study Room</p>
+          <p class="page-sub">Kelompok Fisika · 4 anggota</p>
+        </div>
+      </div>
+      <div style="background:#fff;border:1px solid #E5E7EB;border-radius:9px;padding:6px 9px;display:flex;align-items:center;gap:5px;">
+        <div style="width:8px;height:8px;border-radius:50%;background:#4CAF50;"></div>
+        <span style="font-size:11px;font-weight:600;color:#374151;">Live</span>
+      </div>
+    </div>
+
+    <!-- Members -->
+    <div class="member-grid">
+      <div class="member-card">
+        <div class="member-avatar-wrap">
+          <div class="member-avatar" style="background:#1976D2;">D</div>
+          <div class="status-dot" style="background:#4CAF50;"></div>
+        </div>
+        <div><p class="member-name">Dimas</p><p class="member-status" style="color:#15803D;">● Fokus</p></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar-wrap">
+          <div class="member-avatar" style="background:#9C27B0;">R</div>
+          <div class="status-dot" style="background:#4CAF50;"></div>
+        </div>
+        <div><p class="member-name">Rani</p><p class="member-status" style="color:#15803D;">● Fokus</p></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar-wrap">
+          <div class="member-avatar" style="background:#F57C00;">B</div>
+          <div class="status-dot" style="background:#FFC107;"></div>
+        </div>
+        <div><p class="member-name">Budi</p><p class="member-status" style="color:#92400E;">● Istirahat</p></div>
+      </div>
+      <div class="member-card">
+        <div class="member-avatar-wrap">
+          <div class="member-avatar" style="background:#78909C;">S</div>
+          <div class="status-dot" style="background:#9CA3AF;"></div>
+        </div>
+        <div><p class="member-name">Sinta</p><p class="member-status" style="color:#6B7280;">● Offline</p></div>
+      </div>
+    </div>
+
+    <!-- Pomodoro Timer -->
+    <div class="timer-card">
+      <p class="timer-label">🍅 Sesi Fokus · Sesi 2 dari 4</p>
+      <div class="timer-ring-wrap">
+        <svg width="110" height="110" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="42" fill="none" stroke="#F3F4F6" stroke-width="8"/>
+          <circle cx="50" cy="50" r="42" fill="none" stroke="#E53935" stroke-width="8"
+            stroke-dasharray="263.9" stroke-dashoffset="79"
+            stroke-linecap="round" transform="rotate(-90 50 50)"/>
+        </svg>
+        <div class="timer-time">18:32</div>
+      </div>
+      <div class="timer-controls">
+        <div class="timer-btn-main">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          Pause
+        </div>
+        <div class="timer-btn-sec">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-4.5"/></svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="status-legend">
+      <div class="legend-item"><div class="legend-dot" style="background:#4CAF50;"></div>Fokus</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#FFC107;"></div>Istirahat</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#9CA3AF;"></div>Offline</div>
+    </div>
+
+    <!-- Chat hint -->
+    <div class="chat-hint">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+      <span style="font-size:12px;color:#6B7280;">Chat kelompok... geser ke atas</span>
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" stroke-width="2.5" stroke-linecap="round" style="margin-left:auto;"><path d="M18 15l-6-6-6 6"/></svg>
+    </div>
+
+    <div class="bottom-nav" style="margin-top:auto;">
+      <div class="nav-item">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <span>Beranda</span>
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <span>Belajar</span>
+      </div>
+      <div class="nav-item active">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div class="nav-dot"></div><span>Kelompok</span>
+      </div>
+      <div class="nav-item">
+        <div class="nav-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <span>Profil</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

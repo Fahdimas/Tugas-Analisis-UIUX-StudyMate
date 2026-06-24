@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>StudyMate – Halaman 1: Onboarding</title>
+<link rel="stylesheet" href="shared.css"/>
+<style>
+  .screen-onboard { background: #0D1B4B !important; }
+  .onboard-body {
+    flex: 1; display: flex; flex-direction: column;
+    align-items: center; padding: 52px 22px 22px;
+  }
+  .app-logo {
+    width: 76px; height: 76px; background: var(--blue);
+    border-radius: 24px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 22px;
+  }
+  .onboard-title {
+    font-size: 23px; font-weight: 700; color: #fff;
+    text-align: center; line-height: 1.3; margin-bottom: 10px;
+  }
+  .onboard-sub {
+    font-size: 13px; color: #93C5FD;
+    text-align: center; line-height: 1.7; margin-bottom: 26px;
+  }
+  .feature-list { width: 100%; display: flex; flex-direction: column; gap: 10px; }
+  .feature-item {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--r); padding: 13px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .feature-icon {
+    width: 38px; height: 38px; border-radius: 11px;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .feature-title { font-size: 13px; font-weight: 600; color: #E2E8F0; }
+  .feature-desc { font-size: 11px; color: #64748B; margin-top: 2px; }
+  .dot-row { display: flex; gap: 7px; justify-content: center; margin: 22px 0; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.2); }
+  .dot.active { background: var(--blue); width: 22px; border-radius: 4px; }
+  .btn-main {
+    width: 100%; background: var(--blue); color: #fff;
+    border: none; border-radius: var(--r); padding: 14px;
+    font-size: 14px; font-weight: 700; font-family: var(--font);
+    cursor: pointer; display: flex; align-items: center;
+    justify-content: center; gap: 8px; margin-bottom: 11px;
+  }
+  .login-link { font-size: 12px; color: #64748B; text-align: center; }
+  .login-link span { color: #60A5FA; }
+</style>
+</head>
+<body>
+
+<div class="page-label"><span>📱 Halaman 1 — Onboarding · Screenshot halaman ini untuk laporan</span></div>
+
+<nav class="page-nav">
+  <a href="1_onboarding.html" class="active">1 · Onboarding</a>
+  <a href="2_dashboard.html">2 · Dashboard</a>
+  <a href="3_flashcard.html">3 · Flashcard</a>
+  <a href="4_studyroom.html">4 · Study Room</a>
+</nav>
+
+<div class="phone">
+  <div class="screen screen-onboard">
+    <div class="dynamic-island"></div>
+    <div class="status-bar" style="color:#94A3B8; padding-top:18px;">
+      <span>9:41</span>
+      <div class="icons">
+        <svg width="15" height="11" viewBox="0 0 14 10" fill="none"><rect x="0" y="4" width="3" height="6" rx="1" fill="#94A3B8"/><rect x="4" y="2.5" width="3" height="7.5" rx="1" fill="#94A3B8"/><rect x="8" y="1" width="3" height="9" rx="1" fill="#94A3B8"/><rect x="12" y="0" width="2" height="10" rx="1" fill="white"/></svg>
+        <svg width="16" height="11" viewBox="0 0 15 10" fill="none"><path d="M7.5 2.5C9.5 2.5 11.3 3.3 12.6 4.6L14 3.2C12.3 1.5 10 .5 7.5.5S2.7 1.5 1 3.2L2.4 4.6C3.7 3.3 5.5 2.5 7.5 2.5z" fill="white" fill-opacity=".4"/><path d="M7.5 5C8.8 5 10 5.5 10.8 6.4L12.2 5C11 3.8 9.3 3 7.5 3S4 3.8 2.8 5L4.2 6.4C5 5.5 6.2 5 7.5 5z" fill="white" fill-opacity=".7"/><circle cx="7.5" cy="8.5" r="1.5" fill="white"/></svg>
+        <div class="battery" style="color:#94A3B8;"><div class="battery-fill" style="background:#4CAF50;"></div></div>
+      </div>
+    </div>
+
+    <div class="onboard-body">
+      <div class="app-logo">
+        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+          <rect x="5" y="6" width="22" height="28" rx="4" fill="white" fill-opacity=".25"/>
+          <rect x="9" y="11" width="14" height="2.5" rx="1.25" fill="white"/>
+          <rect x="9" y="16" width="11" height="2.5" rx="1.25" fill="white"/>
+          <rect x="9" y="21" width="14" height="2.5" rx="1.25" fill="white"/>
+          <circle cx="30" cy="30" r="8" fill="#4CAF50"/>
+          <path d="M26 30l3 3 5-6" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <p class="onboard-title">Belajar lebih mudah,<br/>bersama lebih seru.</p>
+      <p class="onboard-sub">Platform belajar kolaboratif untuk<br/>mahasiswa dan pelajar SMA.</p>
+
+      <div class="feature-list">
+        <div class="feature-item">
+          <div class="feature-icon" style="background:#1976D2;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M8 4v16M16 4v16"/></svg>
+          </div>
+          <div>
+            <p class="feature-title">Flashcard &amp; Quiz</p>
+            <p class="feature-desc">Buat &amp; bagikan materi belajar</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" style="background:#388E3C;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <p class="feature-title">Study Room</p>
+            <p class="feature-desc">Belajar bareng dengan Pomodoro</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon" style="background:#7B1FA2;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div>
+            <p class="feature-title">Lacak Progres</p>
+            <p class="feature-desc">Streak harian &amp; leaderboard kelas</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="dot-row">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+
+      <button class="btn-main">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        Mulai Sekarang
+      </button>
+      <p class="login-link">Sudah punya akun? <span>Masuk di sini</span></p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
